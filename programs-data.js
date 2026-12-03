@@ -186,10 +186,10 @@ window.PROGRAMS = [
     "whatYouDo": "Enroll in a Columbia course for college credit, follow university assignments and exams, and manage academic work alongside high school.",
     "details": "College Edge differs from non-credit Columbia Pre-College enrichment: it lets eligible high-school students take university-level credit-bearing classes in academic-year or summer terms.",
     "eligibility": "High school juniors/seniors actively enrolled in secondary school; fall/spring grades 11-12 for domestic students, and summer entry criteria vary.",
-    "deadline": "Spring 2027 general application deadline December 2, 2026",
+    "deadline": "Last published deadline: 2026-12-02 (passed; next date not confirmed)",
     "deadlineISO": "2026-12-02",
-    "status": "Spring 2027 admissions period listed; verify course availability",
-    "applicationState": "open",
+    "status": "The last listed deadline has passed. Check the organizer for extensions or the next application cycle.",
+    "applicationState": "unknown",
     "cost": "College course tuition and fees apply; verify current price and any aid.",
     "costCategory": "fee",
     "deliveryMode": "in-person",
@@ -201,7 +201,7 @@ window.PROGRAMS = [
     "summary": "Enroll in a Columbia course for college credit, follow university assignments and exams, and manage academic work alongside high school.",
     "verified": "2026-10-18",
     "sourceChecked": "2026-10-18",
-    "deadlineNote": "Exact date from organizer page; verify clock time and new updates.",
+    "deadlineNote": "Automatically flagged as past on 2026-12-03. This does not confirm the organizer has closed or reopened applications.",
     "applicationNote": "Check whether your high school permits the course load and review college tuition/credit requirements. Check the organizer's official application page for current instructions, deadlines and complete eligibility."
   },
   {
