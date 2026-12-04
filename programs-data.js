@@ -2608,10 +2608,10 @@ window.PROGRAMS = [
     "whatYouDo": "Audition for an orchestral seat, study with leading musicians, rehearse intensively and perform on a summer concert tour.",
     "details": "NYO-USA is a tuition-free national youth orchestra with professional coaching, a 2027 summer residency in Maryland and a Carnegie Hall concert followed by touring.",
     "eligibility": "U.S. citizens or permanent residents ages 16-19 by July 1, 2027 who are in high school in 2026-27.",
-    "deadline": "December 3, 2026; recommendation deadline December 17.",
+    "deadline": "Last published deadline: 2026-12-03 (passed; next date not confirmed)",
     "deadlineISO": "2026-12-03",
-    "status": "2027 applications open",
-    "applicationState": "open",
+    "status": "The last listed deadline has passed. Check the organizer for extensions or the next application cycle.",
+    "applicationState": "unknown",
     "cost": "Free participation; $30 application fee with need-based waivers.",
     "costCategory": "fee",
     "deliveryMode": "in-person",
@@ -2621,7 +2621,7 @@ window.PROGRAMS = [
     "preparation": "Record audition videos and arrange references; check fee-waiver request timing.",
     "location": "National program; Maryland training residency and Carnegie Hall concert.",
     "summary": "Audition for an orchestral seat, study with leading musicians, rehearse intensively and perform on a summer concert tour.",
-    "deadlineNote": "Published organizer deadline; recheck the official clock time and updates."
+    "deadlineNote": "Automatically flagged as past on 2026-12-04. This does not confirm the organizer has closed or reopened applications."
   },
   {
     "verified": "2026-10-18",
