@@ -1,13 +1,13 @@
 # Official program link audit
 
-Checked at 2026-11-05T13:41:52+00:00. All 170 official URLs were attempted.
+Checked at 2026-12-05T13:37:16+00:00. All 170 official URLs were attempted.
 
 **These checks do not confirm current enrollment, program details, or whether a website blocks bots.**
 
 ## Results
 
-- Responding: **140**
-- Likely broken: **0**
+- Responding: **138**
+- Likely broken: **2**
 - Unverified: **30**
 - Invalid url: **0**
 
@@ -29,6 +29,7 @@ Do not remove programs or automatically replace official URLs based on a single 
 - **the-met-high-school-internships** | unverified | HTTP 429 | HTTP 429. May be blocked, moved or require a browser.
 - **brooklyn-history-summer-scholars** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.
 - **princeton-summer-journalism-program** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.
+- **bric-teen-filmmaking-bootcamp** | likely_broken | HTTP 404 | HTTP 404. May be blocked, moved or require a browser.
 - **columbia-science-honors-program** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.
 - **moma-teens-in-residence** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.
 - **moma-in-the-making** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.
@@ -38,6 +39,7 @@ Do not remove programs or automatically replace official URLs based on a single 
 - **brooklyn-museum-teen-night-committee** | unverified | HTTP 429 | HTTP 429. May be blocked, moved or require a browser.
 - **carnegie-nyo-usa-2027** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.
 - **carnegie-nyo-jazz-2027** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.
+- **ghetto-film-school-new-york-fellows** | likely_broken | HTTP 404 | HTTP 404. May be blocked, moved or require a browser.
 - **minds-matter-nyc** | unverified | HTTP not available | RemoteDisconnected: Remote end closed connection without response
 - **queens-botanical-growing-justice** | unverified | HTTP 520 | HTTP 520. May be blocked, moved or require a browser.
 - **smithsonian-nesst-youth-ambassadors-2026** | unverified | HTTP 403 | HTTP 403. May be blocked, moved or require a browser.

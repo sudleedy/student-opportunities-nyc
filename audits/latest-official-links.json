@@ -1,9 +1,10 @@
 {
-  "checked_at_utc": "2026-11-05T13:41:52+00:00",
+  "checked_at_utc": "2026-12-05T13:37:16+00:00",
   "programs": 170,
   "summary": {
     "unverified": 30,
-    "responding": 140
+    "responding": 138,
+    "likely_broken": 2
   },
   "explanation": "Responding does not mean enrollment is open; unverified links are NOT automatically removed. A 404 may reflect access restrictions and requires editorial review.",
   "links": [
@@ -54,7 +55,7 @@
       "status": "responding",
       "http": 200,
       "final_url": "https://precollege.sps.columbia.edu/admissions/dates-and-deadlines",
-      "page_title": "Admissions Dates and Deadlines | Columbia University Pre-College Programs arrow-right arrow-right arrow-right arrow-right arrow-right arrow-right arrow-right arrow-right ",
+      "page_title": "Admissions Dates and Deadlines | Columbia University Pre-College Programs alert-notification alert-close arrow-right arrow-right arrow-right arrow-right arrow-right arrow",
       "reason": ""
     },
     {
@@ -64,7 +65,7 @@
       "status": "responding",
       "http": 200,
       "final_url": "https://precollege.sps.columbia.edu/admissions/applying-college-edge",
-      "page_title": "Admissions Applying to College Edge | Columbia University Pre-College Programs arrow-right arrow-right arrow-right arrow-right arrow-right arrow-right arrow-right arrow-r",
+      "page_title": "Admissions Applying to College Edge | Columbia University Pre-College Programs alert-notification alert-close arrow-right arrow-right arrow-right arrow-right arrow-right ",
       "reason": ""
     },
     {
@@ -401,11 +402,11 @@
       "id": "bric-teen-filmmaking-bootcamp",
       "title": "BRIC Teen Filmmaking Bootcamp",
       "url": "https://bricartsmedia.org/class/teen-filmmaking-bootcamp-cycle-9-fall-2026/",
-      "status": "responding",
-      "http": 200,
-      "final_url": "https://bricartsmedia.org/class/teen-filmmaking-bootcamp-cycle-9-fall-2026/",
-      "page_title": "Teen Filmmaking Bootcamp Cycle 9 (Fall 2026) | BRIC",
-      "reason": ""
+      "status": "likely_broken",
+      "http": 404,
+      "final_url": "",
+      "page_title": "",
+      "reason": "HTTP 404. May be blocked, moved or require a browser."
     },
     {
       "id": "mayor-s-youth-leadership-council",
@@ -654,7 +655,7 @@
       "status": "responding",
       "http": 200,
       "final_url": "https://bronxzoo.com/teens/project-true/internship",
-      "page_title": "Project TRUE Internship - Bronx Zoo Close",
+      "page_title": "Project TRUE Internship - Bronx Zoo Close Close Close",
       "reason": ""
     },
     {
@@ -674,7 +675,7 @@
       "status": "responding",
       "http": 200,
       "final_url": "https://wp.nyu.edu/gstem/programs/data-science/",
-      "page_title": "dataScience",
+      "page_title": "Intro to Data Science for Machine Learning",
       "reason": ""
     },
     {
@@ -774,7 +775,7 @@
       "status": "responding",
       "http": 200,
       "final_url": "https://www.dorotusa.org/volunteer/summer-teen-internship/",
-      "page_title": "Summer Teen Internship | DOROT",
+      "page_title": "Summer Teen Internship | Dorot",
       "reason": ""
     },
     {
@@ -784,7 +785,7 @@
       "status": "responding",
       "http": 200,
       "final_url": "https://www.dorotusa.org/volunteer/academic-year-teen-internship/",
-      "page_title": "Academic Year Teen Internship | DOROT",
+      "page_title": "Academic Year Teen Internship | Dorot",
       "reason": ""
     },
     {
@@ -981,11 +982,11 @@
       "id": "ghetto-film-school-new-york-fellows",
       "title": "Ghetto Film School: New York Fellows Program",
       "url": "https://www.ghettofilm.org/nyfellows",
-      "status": "responding",
-      "http": 200,
-      "final_url": "https://www.ghettofilm.org/nyfellows",
-      "page_title": "New York Fellows Program — Ghetto Film School",
-      "reason": ""
+      "status": "likely_broken",
+      "http": 404,
+      "final_url": "",
+      "page_title": "",
+      "reason": "HTTP 404. May be blocked, moved or require a browser."
     },
     {
       "id": "girls-write-now-journey-mentorship",
