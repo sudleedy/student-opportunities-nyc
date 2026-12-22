@@ -153,10 +153,10 @@ window.PROGRAMS = [
     "whatYouDo": "Take an accelerated non-credit university-style weekend course, participate in discussions or projects, and receive an instructor evaluation after completion.",
     "details": "Columbia's Academic Year Weekend program offers on-campus and other course options for high school students. It is academic enrichment, not a paid internship or college-credit degree course.",
     "eligibility": "Students in grades 9-12 for the academic-year program; see course prerequisites and admission requirements.",
-    "deadline": "Spring 2027: early registration October 30, 2026; final application deadline December 21, 2026",
+    "deadline": "Last published deadline: 2026-12-21 (passed; next date not confirmed)",
     "deadlineISO": "2026-12-21",
-    "status": "Spring 2027 applications open",
-    "applicationState": "open",
+    "status": "The last listed deadline has passed. Check the organizer for extensions or the next application cycle.",
+    "applicationState": "unknown",
     "cost": "Tuition and fees apply; organizer lists a $500 spring enrollment deposit credited toward costs.",
     "costCategory": "fee",
     "deliveryMode": "in-person",
@@ -168,7 +168,7 @@ window.PROGRAMS = [
     "summary": "Take an accelerated non-credit university-style weekend course, participate in discussions or projects, and receive an instructor evaluation after completion.",
     "verified": "2026-10-18",
     "sourceChecked": "2026-10-18",
-    "deadlineNote": "Exact date from organizer page; verify clock time and new updates.",
+    "deadlineNote": "Automatically flagged as past on 2026-12-22. This does not confirm the organizer has closed or reopened applications.",
     "applicationNote": "Select a course area, arrange transcript and teacher reference, and review costs and financial aid. Check the organizer's official application page for current instructions, deadlines and complete eligibility."
   },
   {
